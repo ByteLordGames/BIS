@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<project xmlns="http://www.purebasic.com/namespace" version="1.0" creator="PureBasic 6.41 (Windows - x64)">
+<project xmlns="http://www.purebasic.com/namespace" version="1.0" creator="PureBasic 6.41 (Windows - x86)">
   <section name="config">
     <options closefiles="1" openmode="1" name="ByteLord Image Server"/>
     <comment>ByteLord Image Server, (c) 2019-2026 ByteLord</comment>
@@ -8,36 +8,36 @@
   <section name="data">
     <explorer view="" pattern="0"/>
     <log show="1"/>
-    <lastopen date="2026-10-25 02:17" user="bytec" host="MENWY"/>
+    <lastopen date="2026-11-27 02:27" user="bytec" host="MENWY"/>
   </section>
   <section name="files">
     <file name="About.pbi">
       <config load="0" scan="1" panel="1" warn="1" lastopen="1" sortindex="1" panelstate="+"/>
-      <fingerprint md5="51848307dceaa06d73ea2e5a8a2953a4"/>
+      <fingerprint md5="670de1396e8962cbac524b41a572d583"/>
     </file>
     <file name="BIS.pb">
       <config load="0" scan="1" panel="1" warn="1" lastopen="1" sortindex="2" panelstate="+"/>
-      <fingerprint md5="2846c0b46b5fc1eca7d24bfe46e5700b"/>
+      <fingerprint md5="f1b17ff167224d46703ff02be8ebc3d9"/>
     </file>
     <file name="ClientConfig.pbi">
       <config load="0" scan="1" panel="1" warn="1" lastopen="1" sortindex="3" panelstate="+"/>
-      <fingerprint md5="8a24cacccee4e5fb0830fcf7e751837e"/>
+      <fingerprint md5="6afdd78288d36e5050836814ab350d6b"/>
     </file>
     <file name="CrossPlatform.pbi">
       <config load="0" scan="1" panel="1" warn="1" lastopen="1" sortindex="4" panelstate="+"/>
-      <fingerprint md5="9166baff93cb6c68c0aa23d4f82a9da0"/>
+      <fingerprint md5="6d1ce64c590d552aae2588892a940e3a"/>
     </file>
     <file name="Helpers.pbi">
       <config load="0" scan="1" panel="1" warn="1" lastopen="1" sortindex="5" panelstate="+"/>
-      <fingerprint md5="c2ef2b7b2ec78f16df8f8e124e039380"/>
+      <fingerprint md5="2a1b62ce240cbd626e37398e1423404c"/>
     </file>
     <file name="ImageServer.pbi">
       <config load="0" scan="1" panel="1" warn="1" lastopen="1" sortindex="6" panelstate="+"/>
-      <fingerprint md5="9d2bf0210e052d4c7ec1667a4f355eae"/>
+      <fingerprint md5="3aa2904b86f64dcfa91d1d2ac43bdc8a"/>
     </file>
     <file name="MainUI.pbi">
       <config load="0" scan="1" panel="1" warn="1" lastopen="1" sortindex="7" panelstate="+"/>
-      <fingerprint md5="3fb2e27cee603737b17793dc33aebdf6"/>
+      <fingerprint md5="721ffb80b8e4b6eb24f3101f54635b14"/>
     </file>
     <file name="frmAbout.pbf">
       <config load="0" scan="1" panel="1" warn="1" lastopen="1" sortindex="8" panelstate="+"/>
